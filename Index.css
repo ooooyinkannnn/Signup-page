@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #25253b;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.page {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.banner-img {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    margin: 12px;
+    border-radius: 20px;
+}
+
+.banner-img img {
+    width: 100%;
+    height: 100%;
+    display: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.image-text {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: white;
+    font-size: 32px;
+    font-weight: 400;
+    font: 32px;
+}
+
+p {
+    font-size: 14px;
+    font-weight: 100;
+    color: #dfdfdf;
+}
+
+
+
+.form {
+    background: #25253b;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    flex: 1;
+    overflow-y: auto;
+    color: #ddd;
+}
+
+.form-text {
+    width: 100%;
+    max-width: 400px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+h2 {
+    text-align: left;
+    font-weight: 500;
+    margin-bottom: 16px;
+    font-size: 32px;
+    font-family: "Poppins", sans-serif;
+}
+
+h5 {
+    text-align: left;
+    font-weight: 100;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    background: #4e4e68;
+    outline: none;
+    box-shadow: none;
+    border: 1px solid #25253b;
+}
+
+.terms {
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.terms input[type="checkbox"] {
+    width: auto; 
+    margin: 0; 
+}
+
+.terms label {
+    margin: 0; 
+    font-size: 14px;
+    display: inline; 
+}
+
+
+button {
+    background-color: rgb(150, 13, 218);
+    height: 48px;
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+    color: aliceblue;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fb07d6;
+    padding-bottom: 10px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: white;
+    color: #333;
+    border: 1px solid #ddd;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
